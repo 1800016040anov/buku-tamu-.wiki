@@ -17,10 +17,10 @@ setelah perintah ini dijalankan maka terdapat beberapa pilihan template  warna y
 3. kemudian setelah repository downloaded maka tahap selanjutnya adalah import template ke module ts pada project yang dibuat tadi. <br>
 https://user-images.githubusercontent.com/62321882/79084118-45d0da80-7d5c-11ea-9f3a-7ba0da0cc184.png <br>
 <br>
-     ##setelah ini kita akan membuat ui design dengan komponent komponent yang telah kita download tadi <br>
-ada 2 point yang akan kita buat yang pertama adalah membuat fitur tambah alamat yang nanti apabila diklik maka  sistem akan membuka dialog yang berisi formulir data <br>
-setiap alamat akan berisis fitur detaile, edit , delete, pada fitur detail akan menampilkan detail dialog, dan edit akan menampilkan dialog edit, serta hapus kan menampilkan dialog konfirmasi untuk penghapusan <br>
+    ## berikutnya kita akan membuat UI design dengan komponent-komponent tadi <br>
+yang pertama adalah membuat fitur tambah alamat yang nanti apabila diklik maka  sistem akan membuka dialog yang berisi formulir data <br>
+yang kedua, setiap alamat akan berisis fitur detaile, edit , delete, pada fitur detail akan menampilkan detail dialog, dan edit akan menampilkan dialog edit, serta hapus kan menampilkan dialog konfirmasi untuk penghapusan <br>
 <br>
-point pertama kita akan membuat fiitur tambah alamat 
+point pertama kita akan membuat fitur tambah alamat 
 
 
