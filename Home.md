@@ -13,4 +13,6 @@ https://user-images.githubusercontent.com/62321882/79083749-4ec0ac80-7d5a-11ea-8
 note : pict diambil dari reka ulang pembuatan karena pada saat buat yang asli penulis tidak melakukan screenshoot <br>
 2. setelah membuat repository baru kita akan mendownload template melalui cmd dengan perintah ng add angular/material<br>
 setelah perintah ini dijalankan maka terdapat beberapa pilihan template  warna yang bisa dipilih mulai dari purple hingga pink. <br>
-3. 
+3. kemudian setelah repository downloaded maka tahap selanjutnya adalah import template ke module ts pada project yang dibuat tadi. <br>
+https://user-images.githubusercontent.com/62321882/79084118-45d0da80-7d5c-11ea-9f3a-7ba0da0cc184.png <br>
+
