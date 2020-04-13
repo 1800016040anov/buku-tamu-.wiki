@@ -38,7 +38,18 @@ setelah itu membuat design untuk menambahkan dialog formulir pada tambah alamat 
 dan tidak lupa menambahkan import mat dialog pada app.compponent.ts serta menambahkan fungsi untuk untuk menampilkan dialog tersebut<br> 
 dan pada button tambah alamat tambahkan click(nama fungsinya ) agar dialog bisa terpanggil pada button<br>
 sehingga hasilnya seperti berikut <br> 
-https://user-images.githubusercontent.com/62321882/79118511-5020c200-7db8-11ea-9a19-8fccfc38498e.png
+https://user-images.githubusercontent.com/62321882/79118511-5020c200-7db8-11ea-9a19-8fccfc38498e.png<br>
+berikutnya adalah membuat isian list pada menu yang sudah kita buat pada card <br>
+yang pertama adalah membuat isian detail 
+<br>
+dengan algoritma yang sama dengan apa yang telah di buat pada button tambah alamat tadi. pertama kita bisa memulai dengan ng generate component detail , setelah itu menambahkan html pada component detail. html lalu menyatukan dengan meng-import component tadi pada app.component.html, serta menambahkan fungsi. begitu juga dengan menu hapus algoritma yang sama dengan fungsi yang hampir sama tentunya hanya saja pada component hapus.ts kita perlu juga menambahkan nya fungsi. hingga hasilnya seperti dibawah : <br> 
+untuk detail : <br> 
+https://user-images.githubusercontent.com/62321882/79121182-e7891380-7dbe-11ea-9e22-44b8c11d9154.png <br>
+dan untuk hapus : <br>
+https://user-images.githubusercontent.com/62321882/79121298-2b7c1880-7dbf-11ea-8b05-ad426f11deeb.png <br>
+selanjutnya untuk komponent edit ini sudah masuk kaitannya dengan database, kita akan membauat sebuah database <br>
+asusmsikan bahwa setiap tools telah tersedia karena sudah dipakai pada semester kemarin. langkah pertama adalah kita akan mendowload sebbuah repository dari github , kemudian taruh pada htdoc pada xampp saudara saudara. setelah semuanya terjadi maka  kita akan membuat silaturrahmi hubungan http angular dengan cara meng-import http client module pada app.module.ts<br>
+
 
 
 
