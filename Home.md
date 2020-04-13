@@ -48,7 +48,11 @@ https://user-images.githubusercontent.com/62321882/79121182-e7891380-7dbe-11ea-9
 dan untuk hapus : <br>
 https://user-images.githubusercontent.com/62321882/79121298-2b7c1880-7dbf-11ea-8b05-ad426f11deeb.png <br>
 selanjutnya untuk komponent edit ini sudah masuk kaitannya dengan database, kita akan membauat sebuah database <br>
-asusmsikan bahwa setiap tools telah tersedia karena sudah dipakai pada semester kemarin. langkah pertama adalah kita akan mendowload sebbuah repository dari github , kemudian taruh pada htdoc pada xampp saudara saudara. setelah semuanya terjadi maka  kita akan membuat silaturrahmi hubungan http angular dengan cara meng-import http client module pada app.module.ts<br>
+asusmsikan bahwa setiap tools telah tersedia karena sudah dipakai pada semester kemarin. langkah pertama adalah kita akan mendowload sebbuah repository dari github , kemudian taruh pada htdoc pada xampp saudara saudara. setelah semuanya terjadi maka  kita akan membuat silaturrahmi hubungan http angular dengan cara meng-import http client module pada app.module.ts<br> kemudian membuat apiservice.ts dengan perintah ng g service api dan import inject dan http clien serta buat fungsi untuk mengambil data pada export class <br> 
+setelah itu buka console pada browser lalu preview status apabila ok berarti sudah berjalan dengan baik. setelah itu membuat database serta kolom pada my sql <br>
+https://user-images.githubusercontent.com/62321882/79122487-f4f3cd00-7dc1-11ea-93a1-04b6a471fe95.png<br>
+note: kesalahan eror yang terjadi spengalaman saya adalah awalnya saya mebuat pada phpmyadmin dan luput unutk mebuat primary key sehingga hasilnya apabila 1 id dihapus maka semuanya ikut kehapus karena id semua data sama. kemudia saya mencoba untuk auto increment pada phpmyadmin namun terkendala eror yang sampai saat ini saya tidak tahu maksud erornya seperti apa, lalu saya mencoba membuat table melalui mysql serta menggatur perimary key dan auto increment pada id , dan ternyata work. <br>
+kemudian berikutnya kita akan mengatur pada api--rest nya  
 
 
 
