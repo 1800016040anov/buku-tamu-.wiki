@@ -25,7 +25,7 @@ point tambah alamat akan  di bentuk pada tool bar , dengan memanfaatkan template
 setelah itu meng-import module toolbar dan button module pada app.module.ts <br>
 dan menambahkan tampilan pada component html hingga terbentuklah toolbar seperti dibawah ini. <br>
 https://user-images.githubusercontent.com/62321882/79116118-d38ae500-7db1-11ea-97f6-6465c6cc0822.png <br>
-berikutnya adalah membuat card pada alamat sebagai salah satu output apabila tambah alamat di simpan langkah langkahnya tidak jauh berbeda dengan tambah alamat tadi hanya tinggal meng-import card ,icon ,dan list , kemudian membuat tampilan di htaml serta style padding pada css sehingga hasilnya sebagai berikut.
+berikutnya adalah membuat card pada alamat sebagai salah satu output apabila tambah alamat di simpan. langkah langkahnya tidak jauh berbeda dengan tambah alamat tadi hanya tinggal meng-import card ,icon ,dan list , kemudian membuat tampilan di htaml serta style padding pada css sehingga hasilnya sebagai berikut.
 https://user-images.githubusercontent.com/62321882/79116644-3d57be80-7db3-11ea-9ef5-53ae0ba56860.png<br>
 note! :untuk pada percobaan awal karena belum di rasuki oleh database, sebenernya format card di isi secara manual pada component html, sebagai contoh gitu <br>
 langkah yang sama untuk pembuatan list menu , pertama import module nya di app.module.ts setelah itu tambahkan component list seperti detail,edit, hapus <br>
