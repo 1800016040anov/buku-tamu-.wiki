@@ -16,7 +16,6 @@ note : pict diambil dari reka ulang pembuatan karena pada saat buat yang asli pe
 setelah perintah ini dijalankan maka terdapat beberapa pilihan template  warna yang bisa dipilih mulai dari purple hingga pink. <br>
 3. kemudian setelah repository downloaded maka tahap selanjutnya adalah import template ke module ts pada project yang dibuat tadi. <br>
 https://user-images.githubusercontent.com/62321882/79084118-45d0da80-7d5c-11ea-9f3a-7ba0da0cc184.png <br>
-<br>
     ## berikutnya kita akan membuat UI design dengan komponent-komponent tadi <br>
 yang pertama adalah membuat fitur tambah alamat yang nanti apabila diklik maka  sistem akan membuka dialog yang berisi formulir data <br>
 yang kedua, setiap alamat akan berisis fitur detaile, edit , delete, pada fitur detail akan menampilkan detail dialog, dan edit akan menampilkan dialog edit, serta hapus kan menampilkan dialog konfirmasi untuk penghapusan <br>
