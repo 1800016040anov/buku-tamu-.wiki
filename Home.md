@@ -33,7 +33,13 @@ langkah yang sama untuk pembuatan list menu , pertama import module nya di app.m
 https://user-images.githubusercontent.com/62321882/79116940-f0c0b300-7db3-11ea-8e73-06fec74d05cf.png <br>
 the next step adalah kita akan membuat  dialog tambah alamat <br> 
 seperti biasanya untuk dialaog ini pada app.component.html kita bisa import modul dialog,form dan input.<br>
-tambahkan component tambah alamat dengan membunuh sementara server angular dengan control c kemudian menuliskan perintah ng generate component tambah alamat 
+tambahkan component tambah alamat dengan membunuh sementara server angular dengan control c kemudian menuliskan perintah ng generate component tambah alamat <br>
+setelah itu agar kedua component bersatu import tambah alamat component ke app.component ts janagan lupa di masukkan entry, ng modul dan deklarasinnya.<br>
+setelah itu membuat design untuk menambahkan dialog formulir pada tambah alamat component html 
+dan tidak lupa menambahkan import mat dialog pada app.compponent.ts serta menambahkan fungsi untuk untuk menampilkan dialog tersebut<br> 
+dan pada button tambah alamat tambahkan click(nama fungsinya ) agar dialog bisa terpanggil pada button<br>
+sehingga hasilnya seperti berikut <br> 
+https://user-images.githubusercontent.com/62321882/79118511-5020c200-7db8-11ea-9a19-8fccfc38498e.png
 
 
 
