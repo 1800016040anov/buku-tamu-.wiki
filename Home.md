@@ -52,7 +52,12 @@ asusmsikan bahwa setiap tools telah tersedia karena sudah dipakai pada semester 
 setelah itu buka console pada browser lalu preview status apabila ok berarti sudah berjalan dengan baik. setelah itu membuat database serta kolom pada my sql <br>
 https://user-images.githubusercontent.com/62321882/79122487-f4f3cd00-7dc1-11ea-93a1-04b6a471fe95.png<br>
 note: kesalahan eror yang terjadi spengalaman saya adalah awalnya saya mebuat pada phpmyadmin dan luput unutk mebuat primary key sehingga hasilnya apabila 1 id dihapus maka semuanya ikut kehapus karena id semua data sama. kemudia saya mencoba untuk auto increment pada phpmyadmin namun terkendala eror yang sampai saat ini saya tidak tahu maksud erornya seperti apa, lalu saya mencoba membuat table melalui mysql serta menggatur perimary key dan auto increment pada id , dan ternyata work. <br>
-kemudian berikutnya kita akan mengatur pada api--rest nya  
+kemudian berikutnya kita akan mengatur pada api--rest nya  <br>
+Buka file pada application/config/database.php dan isikan buku_alamat pada atribut database sesuai dengan nama database yang sudah kita buat pada langkah pertama.Berikutnya buka file application/controllers/Api.php yang ada pada aplikasi API Codeignite setelah itu kita akan menampilkan data pada aplikasi angular. dengan cara update api service dan app.component sesuai dengan yang dijelaskan di modul. <br>
+selanjutnya meng-update fungsi fungsi tadi agar dapat trhubung dengan database<br>
+pertama buka api service dan sesuaikan dengan fungsi yang terdapat pada app.component.ts tidak lupa juga update fungsi lain dan sesuikan dengan modul praktikum  dan tidak lupa pula menambahkan click pada ketiga menulis tadi agar bisa di klik.
+dan jadilah seperti dibawah ini : <br>
+https://user-images.githubusercontent.com/62321882/79123751-05f20d80-7dc5-11ea-9e72-f9634fd0e48a.png
 
 
 
