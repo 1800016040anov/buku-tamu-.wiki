@@ -1,12 +1,12 @@
 # Praktikum membuat buku alamat
 untuk membuat sebuah alamat pada praktikum kali ini dibutuhkan beberapa tools diantaranya 
 1. angular <br>
-2.node.js<br>
-3.npm<br>
-4.text editor<br>
-5.xampp<br>
-6.mysql<br>
-7. cmd jangan lupa bagi pengguna windows <br>
+2. node.js<br>
+3. npm<br>
+4. text editor<br>
+5. xampp<br>
+6. mysql<br>
+7. cmd bagi penganut os windows <br>
 ## langkah langkah praktikum 
 1. kita akan memulai praktikum dengan membuat project baru dengan pering ng new nama project <br>
 terdapat beberapa kali percobaan dan berakhir dengan erorr pada perintah ini karena kesalah nama project dengan syarat  tidak bisa menggunakan  spasi  dan hanya menggunakan alphanumeric charater dashes <br>
