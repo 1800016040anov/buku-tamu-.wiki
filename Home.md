@@ -21,6 +21,21 @@ https://user-images.githubusercontent.com/62321882/79084118-45d0da80-7d5c-11ea-9
 yang pertama adalah membuat fitur tambah alamat yang nanti apabila diklik maka  sistem akan membuka dialog yang berisi formulir data <br>
 yang kedua, setiap alamat akan berisis fitur detaile, edit , delete, pada fitur detail akan menampilkan detail dialog, dan edit akan menampilkan dialog edit, serta hapus kan menampilkan dialog konfirmasi untuk penghapusan <br>
 <br>
-point pertama kita akan membuat fitur tambah alamat 
+point pertama kita akan membuat fitur tambah alamat <br>
+point tambah alamat akan  di bentuk pada tool bar , dengan memanfaatkan template yang sudah di add tadi, pertama menambahkan atribut spacer pada app component.css<br>
+setelah itu meng-import module toolbar dan button module pada app.module.ts <br>
+dan menambahkan tampilan pada component html hingga terbentuklah toolbar seperti dibawah ini. <br>
+https://user-images.githubusercontent.com/62321882/79116118-d38ae500-7db1-11ea-97f6-6465c6cc0822.png <br>
+berikutnya adalah membuat card pada alamat sebagai salah satu output apabila tambah alamat di simpan langkah langkahnya tidak jauh berbeda dengan tambah alamat tadi hanya tinggal meng-import card ,icon ,dan list , kemudian membuat tampilan di htaml serta style padding pada css sehingga hasilnya sebagai berikut.
+https://user-images.githubusercontent.com/62321882/79116644-3d57be80-7db3-11ea-9ef5-53ae0ba56860.png<br>
+note! :untuk pada percobaan awal karena belum di rasuki oleh database, sebenernya format card di isi secara manual pada component html, sebagai contoh gitu <br>
+langkah yang sama untuk pembuatan list menu , pertama import module nya di app.module.ts setelah itu tambahkan component list seperti detail,edit, hapus <br>
+https://user-images.githubusercontent.com/62321882/79116940-f0c0b300-7db3-11ea-8e73-06fec74d05cf.png <br>
+the next step adalah kita akan membuat  dialog tambah alamat <br> 
+seperti biasanya untuk dialaog ini pada app.component.html kita bisa import modul dialog,form dan input.<br>
+tambahkan component tambah alamat dengan membunuh sementara server angular dengan control c kemudian menuliskan perintah ng generate component tambah alamat 
+
+
+
 
 
